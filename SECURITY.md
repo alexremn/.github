@@ -15,8 +15,8 @@ for it.
 Say which repository and version are affected, what an attacker controls and
 what they gain. A reproduction helps most.
 
-You will get an answer within a week; a fix and an advisory follow once the
-problem is confirmed.
+You will get an answer as early as possible, within a week at the latest; a
+fix and an advisory follow once the problem is confirmed.
 
 ## Supported versions
 
